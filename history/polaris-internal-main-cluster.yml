@@ -1,7 +1,7 @@
 url: https://api.skiddle.cloud/internal/polaris/health
 status: up
 code: 200
-responseTime: 110
-lastUpdated: 2026-12-19T01:45:40.470Z
+responseTime: 185
+lastUpdated: 2026-12-20T01:30:27.491Z
 startTime: 2025-11-25T17:12:43.388Z
 generator: Upptime <https://github.com/upptime/upptime>
