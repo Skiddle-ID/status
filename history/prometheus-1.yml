@@ -1,7 +1,7 @@
 url: https://api.skiddle.cloud/cloud/prometheus-1/health
 status: up
 code: 200
-responseTime: 63
-lastUpdated: 2026-12-25T02:49:48.794Z
+responseTime: 36
+lastUpdated: 2026-12-26T02:40:52.792Z
 startTime: 2025-11-25T17:15:35.277Z
 generator: Upptime <https://github.com/upptime/upptime>
